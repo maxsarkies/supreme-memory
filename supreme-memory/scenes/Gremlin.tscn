@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://brqwd71ywj0hi"]
+
+[ext_resource type="Script" uid="uid://b8fxrxb3g7x47" path="res://scenes/gremlin.gd" id="1_c1mih"]
+[ext_resource type="Texture2D" uid="uid://b68lucjutrth2" path="res://spriteart/icon.svg" id="1_spd4a"]
+
+[node name="Gremlin" type="Node2D" unique_id=351434567]
+script = ExtResource("1_c1mih")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=331844674]
+position = Vector2(117, 109)
+texture = ExtResource("1_spd4a")
+
+[node name="Label" type="Label" parent="." unique_id=424126542]
+offset_left = 206.0
+offset_top = 54.0
+offset_right = 329.0
+offset_bottom = 114.0
+theme_override_font_sizes/font_size = 28
+text = "Gremlin
+hp: 3 lv 1"
+
+[node name="Timer" type="Timer" parent="." unique_id=146069325]
+wait_time = 5.0
+one_shot = true
+autostart = true
+
+[node name="Icon2" type="Sprite2D" parent="." unique_id=1284606284]
+visible = false
+position = Vector2(446, 253)
+texture = ExtResource("1_spd4a")
+
+[node name="Icon3" type="Sprite2D" parent="." unique_id=1675669408]
+visible = false
+position = Vector2(595, 253)
+texture = ExtResource("1_spd4a")
+
+[node name="Icon4" type="Sprite2D" parent="." unique_id=1617624086]
+visible = false
+position = Vector2(746, 253)
+texture = ExtResource("1_spd4a")
+
+[node name="Icon5" type="Sprite2D" parent="." unique_id=1442542552]
+visible = false
+position = Vector2(446, 400)
+texture = ExtResource("1_spd4a")
+
+[node name="Icon6" type="Sprite2D" parent="." unique_id=1661110846]
+visible = false
+position = Vector2(595, 400)
+texture = ExtResource("1_spd4a")
+
+[node name="Icon7" type="Sprite2D" parent="." unique_id=578893058]
+visible = false
+position = Vector2(746, 400)
+texture = ExtResource("1_spd4a")
+
+[node name="Icon8" type="Sprite2D" parent="." unique_id=1434262471]
+visible = false
+position = Vector2(446, 549)
+texture = ExtResource("1_spd4a")
+
+[node name="Icon9" type="Sprite2D" parent="." unique_id=1451753819]
+visible = false
+position = Vector2(595, 549)
+texture = ExtResource("1_spd4a")
+
+[node name="Icon10" type="Sprite2D" parent="." unique_id=1621155955]
+visible = false
+position = Vector2(746, 549)
+texture = ExtResource("1_spd4a")

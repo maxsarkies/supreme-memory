@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dhp2xdne5x47l"]
+
+[ext_resource type="Script" uid="uid://qinhq61qqsm7" path="res://scripts/menu.gd" id="1_yqeox"]
+
+[node name="menu" type="Control" unique_id=1325785888]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yqeox")
+
+[node name="Play" type="Button" parent="." unique_id=876270983]
+layout_mode = 0
+offset_left = 124.0
+offset_top = 127.0
+offset_right = 275.0
+offset_bottom = 214.0
+theme_override_font_sizes/font_size = 40
+text = "Play"
+
+[node name="Quit" type="Button" parent="." unique_id=1876770911]
+layout_mode = 0
+offset_left = 124.0
+offset_top = 232.0
+offset_right = 275.0
+offset_bottom = 319.0
+theme_override_font_sizes/font_size = 40
+text = "Quit"
+
+[node name="Label" type="Label" parent="." unique_id=2116281869]
+layout_mode = 0
+offset_left = 73.0
+offset_top = 358.0
+offset_right = 693.0
+offset_bottom = 564.0
+theme_override_font_sizes/font_size = 75
+text = "Super Memory"
+
+[connection signal="pressed" from="Play" to="." method="Play"]
+[connection signal="pressed" from="Quit" to="." method="Quit"]
